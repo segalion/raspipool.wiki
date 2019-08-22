@@ -5,20 +5,20 @@
 A raspberry pi with wifi 
 Even raspberry pi zero w can be enough, its better minimum "raspberry pi 3 B": hats are bigger, and USB ports can be very useful (microphones, webcams...)
 
-1.1) a SD Card. Minimum 8GB, recomended 32 GB. Is very important quallity good A1 speed. I allways use SanDisk Ultra and zero problems in lots of rpis and more than 5 years.
+1) a SD Card. Minimum 8GB, recomended 32 GB. Is very important quallity good A1 speed. I allways use SanDisk Ultra and zero problems in lots of rpis and more than 5 years.
 
-1.2) a very good 5V micro-usb power adaptor. Those from oficial RPI foundation are good.
+2) a very good 5V micro-usb power adaptor. Those from oficial RPI foundation are good.
 
 
 ## 2. Sensors:
 
-2.1) EZO pH Circuit | Atlas Scientific
+1) EZO pH Circuit | Atlas Scientific
 
-2.2) EZO ORP Circuit | Atlas Scientific
+2) EZO ORP Circuit | Atlas Scientific
 
-2.3) one or two carrier board Carrier boards | Atlas Scientific (I need a new post to explain this).
+3) one or two carrier board Carrier boards | Atlas Scientific (I need a new post to explain this).
 
-2.4) one DS18B20 waterproof digital temperature probe ( € 0.21 16% de DESCUENTO|1 M/2 M/2,5 M/3 M DS18B20 Paquete de acero inoxidable impermeable DS18b20 temperatura de la sonda sensor de 18b20 para Arduino Diy Kit-in Sensores from Componentes y suministros electrónicos on Aliexpress.com | Alibaba Group ) and a 4.7Kohms resistance. Directly connected to the GPIO.
+4) one DS18B20 waterproof digital temperature probe ( € 0.21 16% de DESCUENTO|1 M/2 M/2,5 M/3 M DS18B20 Paquete de acero inoxidable impermeable DS18b20 temperatura de la sonda sensor de 18b20 para Arduino Diy Kit-in Sensores from Componentes y suministros electrónicos on Aliexpress.com | Alibaba Group ) and a 4.7Kohms resistance. Directly connected to the GPIO.
 
 ## 3. Relays:
 
