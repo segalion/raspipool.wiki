@@ -5,9 +5,9 @@
 A raspberry pi with wifi 
 Even raspberry pi zero w can be enough, its better minimum "raspberry pi 3 B": hats are bigger, and USB ports can be very useful (microphones, webcams...)
 
-### 1.1 a SD Card. Minimum 8GB, recomended 32 GB. Is very important quallity good A1 speed. I allways use SanDisk Ultra and zero problems in lots of rpis and more than 5 years.
+1.1 a SD Card. Minimum 8GB, recomended 32 GB. Is very important quallity good A1 speed. I allways use SanDisk Ultra and zero problems in lots of rpis and more than 5 years.
 
-### 1.2 a very good 5V micro-usb power adaptor. Those from oficial RPI foundation are good.
+1.2 a very good 5V micro-usb power adaptor. Those from oficial RPI foundation are good.
 
 
 ## 2. Sensors:
