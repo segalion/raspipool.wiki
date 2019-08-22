@@ -20,15 +20,12 @@ Even raspberry pi zero w can be enough, its better minimum "raspberry pi 3 B": h
 
 4) one one-wire [DS18B20 waterprof](https://aliexpress.com/item/32968031204.html) digital temperature probe and a 4.7Kohms resistance. Directly connected to the GPIO.
 
-- and minimun of [4 relays](https://aliexpress.com/item/32961638909.html) [or 6](https://aliexpress.com/item/32997012084.html) controlling :
-  - pump on/off and pump speed (high/low)
-  - muriatic injection (to reduce pH) and bleach injection
 
 ## 3. Relays:
 
 1) stackable gpio relays hat with [4 relays](https://aliexpress.com/item/32961638909.html) [or 6](https://aliexpress.com/item/32997012084.html) controlling :
   - pump on/off and pump speed (high/low)
-  - muriatic injection (to reduce pH) and bleach injection 
+  - muriatic injection (to reduce pH) and bleach injection / SWG control.
 With this solution do not have to weld (but only 5A max current). There are hats with 6 and 8 relays, and even can be stackable (2x6, 3x6 ...). 
 
 Take into account that pump can`t be controlled directly with this relays (max 5A for resistive loads, but 2 or less for inductive loads like motors).
