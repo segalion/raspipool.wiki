@@ -1,0 +1,1 @@
+Here the schema to connect DS18B20 and EZO circuits to the Raspberry pi GPIOs
