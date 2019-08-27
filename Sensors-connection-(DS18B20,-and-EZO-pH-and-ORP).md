@@ -7,9 +7,12 @@ Edit rpi config file with:
 
 `sudo nano /boot/config.txt`
 
-`dtoverlay=w1-gpio
+including this:
+
+```dtoverlay=w1-gpio
 force_turbo=1
 enable_uart=1
 dtoverlay=pi3-disable-bt
 # sencond UART1 /dev/ttyS0 
-dtoverlay=uart1,txd1_pin=32,rxd1_pin=33`
+dtoverlay=uart1,txd1_pin=32,rxd1_pin=33```
+
