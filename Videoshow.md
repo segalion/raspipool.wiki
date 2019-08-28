@@ -1,1 +1,1 @@
-![]("https://raw.githubusercontent.com/segalion/raspipool/master/help/media/Raspipool_Firefox_2019-08-28 13-53-07.gif")
+![](https://raw.githubusercontent.com/segalion/raspipool/master/help/media/Raspipool_Firefox_2019-08-28_13-53-07.gif)
