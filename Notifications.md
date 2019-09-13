@@ -4,6 +4,12 @@ Notifications are one of the most important part of the system. All the design o
 
 So then, is more important to warning that ph has a great varinance than make a (not)reliable acid injection to reduce pH.
 
+## screenshots
+(some outdated...)
+![Notifications page ](https://raw.githubusercontent.com/segalion/raspipool/master/help/media/raspipool_notifications.png)
+
+## List of notifications (some outdated...)
+
 For this, we have lots and lots of notifications about. This is an outdated list of some of them:
 
 Notifications (alerts):
@@ -42,6 +48,4 @@ It is not a fully or static list
 When those events are fired, a message is sended to mobile (pushbullet, hangout, telegram... ot what you want...). Morover, the notifications can be enabled/disabled or limit-configured...
 
 
-## screenshots
-(some outdated...)
 
