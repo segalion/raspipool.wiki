@@ -15,8 +15,8 @@ For this, we have lots and lots of notifications about. This is an outdated list
 Notifications (alerts):
 1. Exceed sensor limits: (more than 2 days (because not automatically corrected):
     1. 1. Temperature limits:
-        1. 1.1. less than 7ºC: frozzen risk [temp> temp_low]
-        1. 1.2. more than 32ºC [temp> temp_high]
+        1. 1. 1. less than 7ºC: frozzen risk [temp> temp_low]
+        1. 1. 2. more than 32ºC [temp> temp_high]
     1. 2. pH limits:
 
 
