@@ -13,11 +13,13 @@ So then, is more important to warning that ph has a great varinance than make a 
 For this, we have lots and lots of notifications about. This is an outdated list of some of them:
 
 Notifications (alerts):
-_1. Exceed sensor limits: (more than 2 days (because not automatically corrected):
-__1.1. Temperature limits:
-___1.1.1. less than 7ºC: frozzen risk [temp> temp_low]
-___1.1.2. more than 32ºC [temp> temp_high]
-__1.2. pH limits:
+1. Exceed sensor limits: (more than 2 days (because not automatically corrected):
+    1.1. Temperature limits:
+        1.1.1. less than 7ºC: frozzen risk [temp> temp_low]
+        1.1.2. more than 32ºC [temp> temp_high]
+    1.2. pH limits:
+
+
 ___1.2.1. less than 6.9: acid [ph> ph_low]
 ___1.2.2. more than 7.6: deficient sanitization [ph> ph_high] (7.9 in case of bromine)
 __1.3. ORP limits:
