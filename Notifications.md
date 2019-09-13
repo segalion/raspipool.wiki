@@ -14,12 +14,12 @@ For this, we have lots and lots of notifications about. This is an outdated list
 
 Notifications (alerts):
 1. Exceed sensor limits: (more than 2 days (because not automatically corrected):
-  1. Temperature limits:
-    1. less than 7ºC: frozzen risk [temp> temp_low]
-    2. more than 32ºC [temp> temp_high]
-  2. pH limits:
-    1. less than 6.9: acid [ph> ph_low]
-    2. more than 7.6: deficient sanitization [ph> ph_high] (7.9 in case of bromine)
+    1. Temperature limits:
+        1. less than 7ºC: frozzen risk [temp> temp_low]
+        2. more than 32ºC [temp> temp_high]
+    2. pH limits:
+        1. less than 6.9: acid [ph> ph_low]
+        2. more than 7.6: deficient sanitization [ph> ph_high] (7.9 in case of bromine)
 
 __1.3. ORP limits:
     1.3.1. less than 600mV: bad sanitization
