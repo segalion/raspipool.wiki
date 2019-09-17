@@ -15,9 +15,9 @@ There are also very modular (and usually quite expensive) professional systems t
 ## Overview
 A quick diagram of what would involve the raspipool project in a pool without automation... Before and after...
 Basically, you need a bypass PVC tube with the sensors, a peristaltic pumps to inject liquids to regulate chemical parameters, and a box with a raspberry pi, that runs all this code, responsible of all automation, monitoring and control.
- 
-![Main control page ](https://raw.githubusercontent.com/segalion/raspipool/master/help/media/raspipool_overview.png)
-On this wiki you can see how to build all this parts.
+This wiki contains all instructions to build all this parts.
+
+![Overview](https://raw.githubusercontent.com/segalion/raspipool/master/help/media/raspipool_overview.png)
 
 ## Screenshots
 Here some screenshots (some outdated) to quickly get an idea of ​​what the project is about...
