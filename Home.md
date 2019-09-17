@@ -1,5 +1,5 @@
 Welcome to the raspipool wiki!
-Here I expose all instructions for build a powerful automation system for swimming-pool maintenance.
+Here its exposed all instructions for build a powerful automation system for swimming-pool maintenance.
 
 ## Intro
 The automation for a swimming-pool is something reserved to top-of-the-range systems. Here you can find a cost-effective, simple but powerful automation-system that you can build by yourself with a little time and effort.
