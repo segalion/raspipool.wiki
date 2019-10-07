@@ -5,9 +5,9 @@ Although you can surely say that not everyone has a pool in their house, only in
 
 And there are one more thing: maintenance of a swimming pool is a very laborious and constant task, where automation can save, not only a lot of time (and money) for the maintainers, but a lot of water for the planet.
 
-Unfortunately, in the residential environment, the annual complete water renewal for each summer period is habitual, so I estimate that more than 30 million m3 of purified!!! water are wasted annually (only in my country) due to the complete filling of swimming pools for the season of bathroom.
+Unfortunately, in the residential environment, the annual complete water renewal for each summer period is habitual, so I estimate that **more than 30 million m3 of purified!!! water are wasted annually (only in my country)** due to the complete filling of swimming pools for the season of bathroom.
 
-There are many causes that justify this behavior, but surely one of the most important is the high cost of an automation system for a pool.
+There are many causes that justify this behavior, but surely one of the most important is the high cost of an automation system for a pool. **This project try to change this**.
 
 ## Motivation
 
